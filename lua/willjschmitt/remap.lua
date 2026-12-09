@@ -18,4 +18,7 @@ vim.o.tabstop = 2
 vim.o.shiftwidth = 2
 
 -- Maps k,j to Esc for more ergonomic exit from insert mode.
-vim.api.nvim_set_keymap('i', 'kj', '<Esc>', { noremap = true })
+vim.api.nvim_set_keymap("i", "kj", "<Esc>", { noremap = true })
+
+-- Never conceal any blocks.
+vim.o.conceallevel = 0
